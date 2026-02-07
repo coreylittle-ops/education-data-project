@@ -1,0 +1,29 @@
+{
+  "dataset_name": "Primary Enrollment and GDP per Capita",
+  "source": {
+    "education_data": "United Nations",
+    "gdp_data": "World Bank (WDI)"
+  },
+  "columns": [
+    {
+      "column_name": "Row",
+      "data_type": "integer",
+      "description": "Sequential row number for the dataset."
+    },
+    {
+      "column_name": "Year",
+      "data_type": "integer",
+      "description": "Calendar year ranging from 2001 to 2020."
+    },
+    {
+      "column_name": "Primary Enrollment",
+      "data_type": "float",
+      "description": "Total primary school enrollment for the selected country."
+    },
+    {
+      "column_name": "GDP",
+      "data_type": "float",
+      "description": "GDP per capita in current US dollars for the selected country."
+    }
+  ]
+}
